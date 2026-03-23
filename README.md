@@ -35,5 +35,5 @@ The following supervised learning models are used in this project:
 Each model is evaluated using standard classification metrics. The Streamlit application allows users to view and compare model performance in an interactive and user-friendly way.
 ## How to Run the Project
 1. Install the required dependencies:
-   ```bash
+   ````bash
    pip install -r requirements.txt
